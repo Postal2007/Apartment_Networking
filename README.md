@@ -1,2 +1,7 @@
 # Apartment_Networking
-Cisco Packet Tracer file built from scratch to display my knowledge on networking. This repo serves as an emulation of how I think Homestead's apartment networks may be set up. Expected to be inaccurate, as this is mainly to further and display my knowledge.
+
+This repo contains a Cisco Packet Tracer file designed from scratch to emulate Homestead's networking. Made for a college project, it is to demonstrate and further my knowledge outside of the typical pre-set lab environment.
+
+This Repository Contains:
+  1. The README file you are currently reading
+  2. Cisco Packet Tracer(.pkt) file
